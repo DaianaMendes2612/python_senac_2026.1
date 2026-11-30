@@ -1,0 +1,18 @@
+{% extends "_base.html" %}
+{% load static %}
+
+{% block title %}Produtos | Pé na Estrada{% endblock %}
+
+{% block content %}
+
+    <ul>
+        <li>ID: {{produto.pk}}</li>
+        <li>Nome: {{produto.nome}}</li>
+        <li>Descrição: {{produto.descricao}}</li>
+        <li>Categoria: {{produto.categoria.nome}}</li>
+        <li>Preço: {{produto.preco}}</li>
+        <li>Quantidade em Estoque: {{produto.quantidade_estoque}}</li>
+
+    </ul>
+    
+{% endblock %}

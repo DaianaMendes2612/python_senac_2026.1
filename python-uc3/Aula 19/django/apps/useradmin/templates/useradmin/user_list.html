@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block title %}Usuários | Pé na Estrada{% endblock %}
+
+{% block content %}
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1 class="mb-0">Usuários</h1>
+        {% if perms.auth.add_user %}
+            <a href="{% url 'useradmin:adicionar' %}" class="btn btn-primary">
+                Adicionar usuário
+            </a>
+        {% endif %}
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-striped table-hover align-middle">
+            <thead>
+                <tr>
+                    <th scope="col">Usuário</th>
+                    <th scope="col">Nome</th>
+                    <th scope="col">E-mail</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for managed_user in users %}
+                    <tr>
+                        <th scope="row">{{ managed_user.username }}</th>
+                        <td>{{ managed_user.get_full_name|default:"—" }}</td>
+                        <td>{{ managed_user.email|default:"—" }}</td>
+                        <td>
+                            {% if managed_user.is_active %}
+                                <span class="badge text-bg-success">Ativo</span>
+                            {% else %}
+                                <span class="badge text-bg-secondary">Inativo</span>
+                            {% endif %}
+                        </td>
+                        <td>
+                            <div class="d-flex flex-wrap gap-2">
+                                {% if perms.auth.view_user %}
+                                    <a href="{% url 'useradmin:detalhes' managed_user.pk %}"
+                                       class="btn btn-sm btn-outline-primary">
+                                        Visualizar
+                                    </a>
+                                {% endif %}
+                                {% if perms.auth.change_user %}
+                                    <a href="{% url 'useradmin:editar' managed_user.pk %}"
+                                       class="btn btn-sm btn-outline-secondary">
+                                        Editar
+                                    </a>
+                                {% endif %}
+                                {% if perms.auth.delete_user %}
+                                    <a href="{% url 'useradmin:excluir' managed_user.pk %}"
+                                       class="btn btn-sm btn-outline-danger">
+                                        Excluir
+                                    </a>
+                                {% endif %}
+                            </div>
+                        </td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="5" class="text-center">Nenhum usuário cadastrado.</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{% endblock %}

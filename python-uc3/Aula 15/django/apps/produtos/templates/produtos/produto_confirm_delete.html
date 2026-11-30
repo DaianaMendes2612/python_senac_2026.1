@@ -1,0 +1,22 @@
+{% extends "_base.html" %}
+{% load static %}
+
+{% block title %}Produtos | Pé na Estrada{% endblock %}
+
+{% block content %}
+
+    <h1 class="mb-4">Remover Produto</h1>
+    <p>Tem certeza que deseja remover o produto {{produto.nome}}?</p>
+
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-danger">
+            Confirma Exclusão
+        </button>
+        <a href="{% url 'produtos:produtos_listar' %}"
+            class="btn btn-outline-secondary">Cancelar</a>
+    </form>        
+
+   
+    
+{% endblock %}

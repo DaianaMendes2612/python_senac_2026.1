@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page_title }} | Pé na Estrada{% endblock %}
+
+{% block content %}
+    <h1 class="mb-4">{{ page_title }}</h1>
+    <p>
+        Tem certeza de que deseja excluir o usuário
+        <strong>{{ managed_user.username }}</strong>?
+    </p>
+
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-danger">Confirmar exclusão</button>
+        <a href="{% url 'useradmin:lista' %}" class="btn btn-outline-secondary">
+            Cancelar
+        </a>
+    </form>
+{% endblock %}

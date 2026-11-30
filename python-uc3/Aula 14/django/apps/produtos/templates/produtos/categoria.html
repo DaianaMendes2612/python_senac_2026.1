@@ -1,0 +1,41 @@
+{% extends "_base.html" %}
+{% load static %}
+
+{% block title %}Categoria | Pé na Estrada {% endblock%}
+
+{% block content %}
+    <div class="d-flex justify-content-between align-items-center mb-4">
+     <h2 class="h4 mb-0">Categorias</h2>
+    </div>
+
+    <div class="table-responsive shadow-sm rounded">
+     <table class="table table-hover table-striped align-middle mb-0">
+       <thead class="table-dark">
+            <tr>
+                <th scope="col">Nome</th>
+                <th scope="col">Descrição</th>
+                <th scope="col" class="text-end">Preço</th>
+                
+            </tr>
+        </thead>
+        <tbody>
+        {% for categoria in categorias %}
+            <tr>
+                <td class="fw-semibold">{{ categoria.nome }}</td>
+                <td class="text-muted">{{ categoria.descricao}}</td>
+                <td class="text-end"><a href="#" class="btn btn-sm btn-outline-primary">Editar</a>
+                                    <a href="#" class="btn btn-sm btn-outline-danger">Excluir</a>
+                </td>
+            </tr>    
+    {% empty %}
+            <tr>
+                <td colspan="3" class="text-center py-4 text-muted">Não há categorias cadastradas.</td>
+            </tr>
+
+    {% endfor %}
+
+        </tbody>
+    </table>
+    </div>
+
+{% endblock %}

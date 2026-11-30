@@ -1,0 +1,29 @@
+{% extends "_base.html" %}
+{% load static %}
+
+{% block title %}Produto | Pé na Estrada {% endblock%}
+
+{% block content %}
+    <div class="d-flex justify-content-between align-items-center mb-4">
+    <h2 class="h4 mb-0">Lista de Produtos</h2>
+    </div>
+
+    <div class="table-responsive">
+    <table>
+        {% for produto in produtos %}
+            <tr>
+                <td>{{produto.nome}}</td>
+                <td>{{produto.descricao}}</td>
+                <td class="text-end">R${{produto.preco}}</td>
+            </tr>
+               
+    {% empty %}
+        <tr>
+            <td>Não há produtos cadastrados</td>
+        </tr>
+
+    {% endfor %}
+
+    </table>>
+
+{% endblock %}

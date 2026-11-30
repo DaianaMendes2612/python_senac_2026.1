@@ -1,0 +1,22 @@
+[
+  {"nome": "Esportivo", "descricao": "Produtos desenvolvidos para práticas esportivas, treinos de alta intensidade e atividades físicas."},
+  {"nome": "Casual", "descricao": "Itens confortáveis e versáteis para o uso cotidiano e momentos de lazer."},
+  {"nome": "Social", "descricao": "Peças elegantes indicadas para eventos formais, reuniões corporativas e ocasiões especiais."},
+  {"nome": "Executivo", "descricao": "Produtos voltados ao ambiente de trabalho formal e viagens de negócios."},
+  {"nome": "Outdoor e Aventura", "descricao": "Equipamentos e vestuário resistentes para trilhas, camping e atividades ao ar livre."},
+  {"nome": "Fitness e Academia", "descricao": "Artigos específicos para musculação, crossfit, pilates e exercícios funcionais."},
+  {"nome": "Corrida e Caminhada", "descricao": "Produtos leves e anatômicos focados em amortecimento e performance na corrida."},
+  {"nome": "Praia e Piscina", "descricao": "Itens resistentes à água e ao sol, ideais para ambientes aquáticos e verão."},
+  {"nome": "Inverno e Frio Intenso", "descricao": "Produtos térmicos e de alta proteção contra baixas temperaturas e vento."},
+  {"nome": "Urbano e Streetwear", "descricao": "Estilo contemporâneo inspirado na cultura urbana, skate e moda de rua."},
+  {"nome": "Homewear e Conforto", "descricao": "Peças macias e aconchegantes pensadas para o descanso e uso doméstico."},
+  {"nome": "Festa e Gala", "descricao": "Artigos sofisticados com acabamento refinado para eventos noturnos e celebrações."},
+  {"nome": "Infantil e Escolar", "descricao": "Produtos duráveis e seguros adaptados para a rotina escolar e recreação infantil."},
+  {"nome": "Viagem e Turismo", "descricao": "Itens práticos, compactos e funcionais para deslocamentos e bagagens."},
+  {"nome": "Ciclismo", "descricao": "Produtos aerodinâmicos e com proteção específica para pedaladas urbanas ou em trilhas."},
+  {"nome": "Artes Marciais e Lutas", "descricao": "Equipamentos e vestuário reforçados para treinos de contato e competições."},
+  {"nome": "Profissional e EPI", "descricao": "Produtos de alta resistência voltados para segurança e desempenho no trabalho operacional."},
+  {"nome": "Maternidade e Gestante", "descricao": "Itens ergonômicos e adaptáveis para conforto durante a gestação e pós-parto."},
+  {"nome": "Sustentável e Eco", "descricao": "Produtos fabricados com materiais reciclados, orgânicos ou de baixo impacto ambiental."},
+  {"nome": "Minimalista e Básico", "descricao": "Peças essenciais com cores neutras e design atemporal para combinações diversas."}
+]
