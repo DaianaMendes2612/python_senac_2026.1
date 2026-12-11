@@ -1,0 +1,56 @@
+{% extends "loja/base.html" %}
+
+{% block title %}{{ livro.titulo }} — Livraria{% endblock %}
+
+{% block content %}
+  <a href="{% url 'loja:catalogo' %}" class="btn btn-outline-dark btn-sm mb-4">← Voltar ao catálogo</a>
+
+  <div class="row g-4 border rounded p-3 bg-white">
+    <div class="col-md-4">
+      {% if livro.capa %}
+        <img src="{{ livro.capa.url }}" class="img-fluid rounded" alt="Capa de {{ livro.titulo }}">
+      {% else %}
+        <div class="d-flex align-items-center justify-content-center bg-light text-muted rounded" style="height: 360px;">
+          Sem capa cadastrada
+        </div>
+      {% endif %}
+    </div>
+
+    <div class="col-md-8">
+      <h1 class="h2">{{ livro.titulo }}</h1>
+      <p class="mb-1"><strong>Autor(a):</strong> {{ livro.autor }}</p>
+      <p class="mb-1">
+        <strong>Categoria:</strong>
+        <a href="{% url 'loja:por_categoria' livro.categoria.id %}" class="text-dark">{{ livro.categoria.nome }}</a>
+      </p>
+      <p class="mb-3">
+        <strong>ISBN:</strong> {{ livro.isbn|default:"Não informado" }}
+      </p>
+
+      <div class="fs-3 fw-bold text-dark mb-2">R$ {{ livro.preco }}</div>
+
+      <p class="mb-3">
+        <strong>Disponibilidade:</strong>
+        {% if livro.estoque > 0 %}
+          <span class="badge bg-success">Em estoque ({{ livro.estoque }})</span>
+        {% else %}
+          <span class="badge bg-danger">Esgotado</span>
+        {% endif %}
+      </p>
+
+      {% if livro.estoque > 0 %}
+        <form method="post" action="{% url 'loja:adicionar_ao_carrinho' livro.pk %}" class="d-flex flex-wrap gap-2 align-items-center mb-4">
+          {% csrf_token %}
+          <label for="id_quantidade" class="fw-semibold">Qtd:</label>
+          <input id="id_quantidade" type="number" name="quantidade" value="1" min="1" max="{{ livro.estoque }}" class="form-control" style="width: 80px;">
+          <button type="submit" class="btn btn-dark">Adicionar ao carrinho</button>
+          <button type="submit" name="destino" value="carrinho" class="btn btn-success">Comprar e ver carrinho</button>
+        </form>
+      {% endif %}
+
+      <hr>
+      <h2 class="h5">Sinopse</h2>
+      <p style="white-space: pre-line;">{{ livro.sinopse|default:"Sinopse não cadastrada para este título." }}</p>
+    </div>
+  </div>
+{% endblock %}

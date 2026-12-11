@@ -1,0 +1,399 @@
+[
+  {
+    "categoria": "Programação e Tecnologia",
+    "titulo": "Python Fluente na Prática",
+    "autor": "Luciano Ramalho",
+    "isbn": "9788575228001",
+    "sinopse": "Guia completo para escrever código Python limpo, idiomático e eficiente em projetos reais.",
+    "preco": "89.90",
+    "estoque": 12,
+    "cor_capa": "#1e3a8a"
+  },
+  {
+    "categoria": "Programação e Tecnologia",
+    "titulo": "Django para Projetos Web",
+    "autor": "William S. Vincent",
+    "isbn": "9788575228002",
+    "sinopse": "Construção de aplicações web robustas com models, class-based views, templates e ORM.",
+    "preco": "74.50",
+    "estoque": 8,
+    "cor_capa": "#065f46"
+  },
+  {
+    "categoria": "Administração e Gestão",
+    "titulo": "Gestão Estratégica de Processos",
+    "autor": "Idalberto Chiavenato",
+    "isbn": "9788575228003",
+    "sinopse": "Conceitos essenciais de planejamento organizacional, indicadores e tomada de decisão.",
+    "preco": "112.00",
+    "estoque": 6,
+    "cor_capa": "#7c2d12"
+  },
+  {
+    "categoria": "Administração e Gestão",
+    "titulo": "Administração Geral e Pública",
+    "autor": "José Matias-Pereira",
+    "isbn": "9788597014204",
+    "sinopse": "Fundamentos da gestão moderna, organização de equipes, controle e eficiência operacional.",
+    "preco": "96.00",
+    "estoque": 9,
+    "cor_capa": "#92400e"
+  },
+  {
+    "categoria": "Literatura Brasileira",
+    "titulo": "Dom Casmurro",
+    "autor": "Machado de Assis",
+    "isbn": "9788594318608",
+    "sinopse": "Clássico da literatura brasileira narrado por Bento Santiago sobre memória, ciúme e dúvida.",
+    "preco": "34.90",
+    "estoque": 15,
+    "cor_capa": "#581c87"
+  },
+  {
+    "categoria": "Literatura Brasileira",
+    "titulo": "A Hora da Estrela",
+    "autor": "Clarice Lispector",
+    "isbn": "9788532508126",
+    "sinopse": "A trajetória delicada e comovente de Macabéa no Rio de Janeiro.",
+    "preco": "39.90",
+    "estoque": 10,
+    "cor_capa": "#831843"
+  },
+  {
+    "categoria": "Ficção Científica",
+    "titulo": "Duna",
+    "autor": "Frank Herbert",
+    "isbn": "9788576573135",
+    "sinopse": "Intrigas políticas, ecologia e sobrevivência no planeta desértico Arrakis.",
+    "preco": "99.90",
+    "estoque": 7,
+    "cor_capa": "#9a3412"
+  },
+  {
+    "categoria": "Ficção Científica",
+    "titulo": "Fundação",
+    "autor": "Isaac Asimov",
+    "isbn": "9788576572671",
+    "sinopse": "A preservação do conhecimento humano diante da queda de um império galáctico.",
+    "preco": "79.90",
+    "estoque": 11,
+    "cor_capa": "#1e40af"
+  },
+  {
+    "categoria": "Mistério e Suspense",
+    "titulo": "O Assassinato no Expresso do Oriente",
+    "autor": "Agatha Christie",
+    "isbn": "9788595080638",
+    "sinopse": "Hercule Poirot investiga um crime misterioso a bordo de um trem bloqueado pela neve.",
+    "preco": "49.90",
+    "estoque": 14,
+    "cor_capa": "#1f2937"
+  },
+  {
+    "categoria": "Mistério e Suspense",
+    "titulo": "E Não Sobrou Nenhum",
+    "autor": "Agatha Christie",
+    "isbn": "9788595080058",
+    "sinopse": "Dez estranhos são convidados para uma ilha isolada e passam a ser eliminados um a um.",
+    "preco": "52.90",
+    "estoque": 9,
+    "cor_capa": "#312e81"
+  },
+  {
+    "categoria": "Economia e Finanças",
+    "titulo": "A Psicologia Financeira",
+    "autor": "Morgan Housel",
+    "isbn": "9786555111101",
+    "sinopse": "Lições atemporais sobre comportamento, riqueza, ganância e decisões financeiras.",
+    "preco": "54.90",
+    "estoque": 11,
+    "cor_capa": "#0f766e"
+  },
+  {
+    "categoria": "Economia e Finanças",
+    "titulo": "O Homem Mais Rico da Babilônia",
+    "autor": "George S. Clason",
+    "isbn": "9788595081536",
+    "sinopse": "Princípios práticos de orçamento, poupança, controle de gastos e multiplicação de capital.",
+    "preco": "32.90",
+    "estoque": 18,
+    "cor_capa": "#115e59"
+  },
+  {
+    "categoria": "Ciência e Matemática",
+    "titulo": "Uma Breve História do Tempo",
+    "autor": "Stephen Hawking",
+    "isbn": "9788580576467",
+    "sinopse": "Do Big Bang aos buracos negros: os mistérios do universo explicados de forma acessível.",
+    "preco": "64.00",
+    "estoque": 9,
+    "cor_capa": "#172554"
+  },
+  {
+    "categoria": "Ciência e Matemática",
+    "titulo": "Cosmos",
+    "autor": "Carl Sagan",
+    "isbn": "9788535928570",
+    "sinopse": "Uma viagem pela astronomia, método científico e a curiosidade humana sobre o universo.",
+    "preco": "74.90",
+    "estoque": 7,
+    "cor_capa": "#1e1b4b"
+  },
+  {
+    "categoria": "Fantasia",
+    "titulo": "O Hobbit",
+    "autor": "J.R.R. Tolkien",
+    "isbn": "9788595084742",
+    "sinopse": "A jornada inesperada de Bilbo Bolseiro pela Terra-média ao lado de anões e do mago Gandalf.",
+    "preco": "69.90",
+    "estoque": 13,
+    "cor_capa": "#14532d"
+  },
+  {
+    "categoria": "Fantasia",
+    "titulo": "A Sociedade do Anel",
+    "autor": "J.R.R. Tolkien",
+    "isbn": "9788595084759",
+    "sinopse": "O início da missão para destruir o Um Anel antes que caia nas mãos de Sauron.",
+    "preco": "79.90",
+    "estoque": 10,
+    "cor_capa": "#166534"
+  },
+  {
+    "categoria": "Psicologia",
+    "titulo": "Rápido e Devagar: Duas Formas de Pensar",
+    "autor": "Daniel Kahneman",
+    "isbn": "9788539003839",
+    "sinopse": "Como os sistemas intuitivo e analítico moldam nossos julgamentos e escolhas.",
+    "preco": "79.00",
+    "estoque": 5,
+    "cor_capa": "#3730a3"
+  },
+  {
+    "categoria": "Psicologia",
+    "titulo": "O Poder do Hábito",
+    "autor": "Charles Duhigg",
+    "isbn": "9788539004119",
+    "sinopse": "Como funcionam os ciclos de rotina na vida pessoal e organizacional e como transformá-los.",
+    "preco": "59.90",
+    "estoque": 12,
+    "cor_capa": "#4338ca"
+  },
+  {
+    "categoria": "História",
+    "titulo": "Sapiens: Uma Breve História da Humanidade",
+    "autor": "Yuval Noah Harari",
+    "isbn": "9788525432186",
+    "sinopse": "A evolução da espécie humana desde a Idade da Pedra até a era tecnológica.",
+    "preco": "84.90",
+    "estoque": 8,
+    "cor_capa": "#713f12"
+  },
+  {
+    "categoria": "História",
+    "titulo": "1808",
+    "autor": "Laurentino Gomes",
+    "isbn": "9788525047427",
+    "sinopse": "A fuga da família real portuguesa para o Brasil e os impactos políticos e culturais da mudança."
+  },
+  {
+    "categoria": "Biografia e Memórias",
+    "titulo": "Steve Jobs",
+    "autor": "Walter Isaacson",
+    "isbn": "9788535919714",
+    "sinopse": "Biografia abrangente sobre a trajetória, o processo criativo e os desafios de Steve Jobs.",
+    "preco": "89.90",
+    "estoque": 7,
+    "cor_capa": "#1e293b"
+  },
+  {
+    "categoria": "Biografia e Memórias",
+    "titulo": "Eu Sou Malala",
+    "autor": "Malala Yousafzai",
+    "isbn": "9788535923636",
+    "sinopse": "O relato pessoal da ativista paquistanesa sobre a defesa do direito à educação.",
+    "preco": "54.90",
+    "estoque": 10,
+    "cor_capa": "#0f766e"
+  },
+  {
+    "categoria": "Direito e Cidadania",
+    "titulo": "Curso de Direito Constitucional",
+    "autor": "Gilmar Ferreira Mendes",
+    "isbn": "9788553615429",
+    "sinopse": "Estudo sistemático dos princípios constitucionais, direitos fundamentais e organização do Estado.",
+    "preco": "149.00",
+    "estoque": 5,
+    "cor_capa": "#1e3a8a"
+  },
+  {
+    "categoria": "Direito e Cidadania",
+    "titulo": "Direitos Humanos e Cidadania",
+    "autor": "Flávia Piovesan",
+    "isbn": "9788553608124",
+    "sinopse": "Análise da proteção internacional e nacional dos direitos humanos e da participação cidadã.",
+    "preco": "94.00",
+    "estoque": 8,
+    "cor_capa": "#312e81"
+  },
+  {
+    "categoria": "Educação e Pedagogia",
+    "titulo": "Pedagogia da Autonomia",
+    "autor": "Paulo Freire",
+    "isbn": "9788577531026",
+    "sinopse": "Reflexões fundamentais sobre prática docente, ética, diálogo e formação de educadores.",
+    "preco": "42.90",
+    "estoque": 14,
+    "cor_capa": "#9a3412"
+  },
+  {
+    "categoria": "Educação e Pedagogia",
+    "titulo": "Didática Geral",
+    "autor": "José Carlos Libâneo",
+    "isbn": "9788524916830",
+    "sinopse": "Métodos de ensino, planejamento de aula, avaliação e organização do trabalho pedagógico.",
+    "preco": "68.00",
+    "estoque": 9,
+    "cor_capa": "#7c2d12"
+  },
+  {
+    "categoria": "Filosofia",
+    "titulo": "A República",
+    "autor": "Platão",
+    "isbn": "9788525415684",
+    "sinopse": "Diálogo clássico sobre justiça, ética, política e a formação do pensamento filosófico.",
+    "preco": "44.90",
+    "estoque": 11,
+    "cor_capa": "#581c87"
+  },
+  {
+    "categoria": "Filosofia",
+    "titulo": "Meditações",
+    "autor": "Marco Aurélio",
+    "isbn": "9788525434128",
+    "sinopse": "Anotações pessoais sobre estoicismo, autocontrole, dever e serenidade diante das adversidades.",
+    "preco": "39.90",
+    "estoque": 13,
+    "cor_capa": "#4c1d95"
+  },
+  {
+    "categoria": "Infantojuvenil",
+    "titulo": "O Pequeno Príncipe",
+    "autor": "Antoine de Saint-Exupéry",
+    "isbn": "9788595081512",
+    "sinopse": "História poética sobre amizade, imaginação e descobertas de um jovem viajante entre planetas.",
+    "preco": "29.90",
+    "estoque": 16,
+    "cor_capa": "#0369a1"
+  },
+  {
+    "categoria": "Infantojuvenil",
+    "titulo": "O Menino Maluquinho",
+    "autor": "Ziraldo",
+    "isbn": "9788506086601",
+    "sinopse": "Aventuras cheias de humor e criatividade de um menino curioso e cheio de energia.",
+    "preco": "45.00",
+    "estoque": 12,
+    "cor_capa": "#b45309"
+  },
+  {
+    "categoria": "Literatura Estrangeira",
+    "titulo": "1984",
+    "autor": "George Orwell",
+    "isbn": "9788535914849",
+    "sinopse": "Romance distópico sobre vigilância extrema, manipulação da linguagem e liberdade individual.",
+    "preco": "49.90",
+    "estoque": 12,
+    "cor_capa": "#334155"
+  },
+  {
+    "categoria": "Literatura Estrangeira",
+    "titulo": "Orgulho e Preconceito",
+    "autor": "Jane Austen",
+    "isbn": "9788544001820",
+    "sinopse": "Clássico sobre relacionamentos, expectativas sociais e amadurecimento na Inglaterra rural.",
+    "preco": "46.90",
+    "estoque": 10,
+    "cor_capa": "#831843"
+  },
+  {
+    "categoria": "Poesia",
+    "titulo": "Alguma Poesia",
+    "autor": "Carlos Drummond de Andrade",
+    "isbn": "9788535917468",
+    "sinopse": "Poemas marcantes do modernismo brasileiro explorando o cotidiano, a ironia e a existência.",
+    "preco": "37.90",
+    "estoque": 9,
+    "cor_capa": "#065f46"
+  },
+  {
+    "categoria": "Poesia",
+    "titulo": "Poemas Escolhidos",
+    "autor": "Cecília Meireles",
+    "isbn": "9788526018723",
+    "sinopse": "Seleção lírica com temas como o tempo, a memória, a natureza e a sensibilidade poética.",
+    "preco": "35.90",
+    "estoque": 8,
+    "cor_capa": "#115e59"
+  },
+  {
+    "categoria": "Romance",
+    "titulo": "A Culpa É das Estrelas",
+    "autor": "John Green",
+    "isbn": "9788580572261",
+    "sinopse": "História de afeto, humor e coragem entre dois jovens que se conhecem em um grupo de apoio.",
+    "preco": "44.90",
+    "estoque": 11,
+    "cor_capa": "#1d4ed8"
+  },
+  {
+    "categoria": "Romance",
+    "titulo": "Como Eu Era Antes de Você",
+    "autor": "Jojo Moyes",
+    "isbn": "9788580573749",
+    "sinopse": "Romance contemporâneo sobre escolhas, empatia e transformação pessoal.",
+    "preco": "47.90",
+    "estoque": 10,
+    "cor_capa": "#9d174d"
+  },
+  {
+    "categoria": "Saúde e Bem-Estar",
+    "titulo": "Hábitos Atômicos",
+    "autor": "James Clear",
+    "isbn": "9788550807566",
+    "sinopse": "Método prático para construir rotinas saudáveis consistentes e abandonar comportamentos nocivos.",
+    "preco": "59.90",
+    "estoque": 14,
+    "cor_capa": "#14532d"
+  },
+  {
+    "categoria": "Saúde e Bem-Estar",
+    "titulo": "O Cérebro Centrado no Corpo",
+    "autor": "Lisa Feldman Barrett",
+    "isbn": "9788539007653",
+    "sinopse": "Como a regulação corporal, o sono e o estresse influenciam a saúde mental e o bem-estar.",
+    "preco": "69.90",
+    "estoque": 6,
+    "cor_capa": "#0f766e"
+  },
+  {
+    "categoria": "Terror e Horror",
+    "titulo": "O Iluminado",
+    "autor": "Stephen King",
+    "isbn": "9788581050485",
+    "sinopse": "Isolamento, tensão psicológica e eventos sobrenaturais em um hotel nas montanhas durante o inverno.",
+    "preco": "64.90",
+    "estoque": 9,
+    "cor_capa": "#7f1d1d"
+  },
+  {
+    "categoria": "Terror e Horror",
+    "titulo": "Drácula",
+    "autor": "Bram Stoker",
+    "isbn": "9788537816226",
+    "sinopse": "Clássico da literatura gótica de horror sobre mistério, suspense e enfrentamento ao sobrenatural.",
+    "preco": "49.90",
+    "estoque": 11,
+    "cor_capa": "#450a0a"
+  }
+]

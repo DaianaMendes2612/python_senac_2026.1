@@ -1,0 +1,57 @@
+{% extends "loja/base.html" %}
+
+{% block title %}Carrinho — Livraria{% endblock %}
+
+{% block content %}
+  <a href="{% url 'loja:catalogo' %}" class="btn btn-outline-dark btn-sm mb-3">← Continuar comprando</a>
+  <h1 class="h3 mb-4">Carrinho de Compras</h1>
+
+  {% if carrinho|length > 0 %}
+    <div class="table-responsive">
+      <table class="table align-middle">
+        <thead class="table-light">
+          <tr>
+            <th>Livro</th>
+            <th>Preço unitário</th>
+            <th>Quantidade</th>
+            <th>Subtotal</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for item in carrinho %}
+            <tr>
+              <td>
+                <a href="{% url 'loja:detalhe_livro' item.livro.pk %}" class="fw-semibold text-dark text-decoration-none">
+                  {{ item.livro.titulo }}
+                </a><br>
+                <small class="text-muted">{{ item.livro.autor }}</small>
+              </td>
+              <td>R$ {{ item.preco_unitario }}</td>
+              <td>
+                <form method="post" action="{% url 'loja:atualizar_quantidade_carrinho' item.livro.pk %}" class="d-flex gap-2 align-items-center">
+                  {% csrf_token %}
+                  <input type="number" name="quantidade" value="{{ item.quantidade }}" min="0" max="{{ item.livro.estoque }}" class="form-control form-control-sm" style="width: 75px;">
+                  <button type="submit" class="btn btn-dark btn-sm">Atualizar</button>
+                </form>
+              </td>
+              <td class="fw-bold">R$ {{ item.subtotal }}</td>
+              <td>
+                <form method="post" action="{% url 'loja:remover_do_carrinho' item.livro.pk %}">
+                  {% csrf_token %}
+                  <button type="submit" class="btn btn-outline-danger btn-sm">Remover</button>
+                </form>
+              </td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="text-end mt-3">
+      <p class="fs-4 fw-bold">Total: R$ {{ carrinho.get_total }}</p>
+    </div>
+  {% else %}
+    <div class="alert alert-secondary">Seu carrinho está vazio no momento.</div>
+  {% endif %}
+{% endblock %}

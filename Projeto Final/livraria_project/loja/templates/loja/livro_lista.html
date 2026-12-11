@@ -1,0 +1,48 @@
+{% extends "loja/base.html" %}
+
+{% block content %}
+<div class="container py-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h3 mb-0">Livros</h1>
+    <a href="{% url 'loja:livro_criar' %}" class="btn btn-success">+ Novo Livro</a>
+  </div>
+
+  {% if messages %}
+    {% for message in messages %}
+      <div class="alert alert-success">{{ message }}</div>
+    {% endfor %}
+  {% endif %}
+
+  <table class="table table-striped align-middle">
+    <thead>
+      <tr>
+        <th>Título</th>
+        <th>Autor</th>
+        <th>Categoria</th>
+        <th>Preço</th>
+        <th>Estoque</th>
+        <th class="text-end">Ações</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for livro in livros %}
+        <tr>
+          <td>{{ livro.titulo }}</td>
+          <td>{{ livro.autor }}</td>
+          <td>{{ livro.categoria.nome }}</td>
+          <td>R$ {{ livro.preco }}</td>
+          <td>{{ livro.estoque }}</td>
+          <td class="text-end">
+            <a href="{% url 'loja:livro_editar' livro.id %}" class="btn btn-sm btn-outline-primary">Editar</a>
+            <a href="{% url 'loja:livro_excluir' livro.id %}" class="btn btn-sm btn-outline-danger">Excluir</a>
+          </td>
+        </tr>
+      {% empty %}
+        <tr>
+          <td colspan="6" class="text-center text-muted">Nenhum livro cadastrado.</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

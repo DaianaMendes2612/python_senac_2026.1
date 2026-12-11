@@ -1,0 +1,62 @@
+[
+  {
+    "nome_completo": "Ana Carolina Ferreira",
+    "email": "ana.ferreira@exemplo.com",
+    "telefone": "(24) 99811-2233",
+    "cep": "25685-000",
+    "endereco": "Rua do Imperador",
+    "numero": "120",
+    "complemento": "Apto 201",
+    "bairro": "Centro",
+    "cidade": "Petrópolis",
+    "estado": "RJ"
+  },
+  {
+    "nome_completo": "Bruno Henrique Almeida",
+    "email": "bruno.almeida@exemplo.com",
+    "telefone": "(24) 99722-3344",
+    "cep": "25685-060",
+    "endereco": "Av. Koeler",
+    "numero": "450",
+    "complemento": "",
+    "bairro": "Centro",
+    "cidade": "Petrópolis",
+    "estado": "RJ"
+  },
+  {
+    "nome_completo": "Camila Souza Oliveira",
+    "email": "camila.oliveira@exemplo.com",
+    "telefone": "(21) 98833-4455",
+    "cep": "22410-001",
+    "endereco": "Rua Visconde de Pirajá",
+    "numero": "80",
+    "complemento": "Bloco B",
+    "bairro": "Ipanema",
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ"
+  },
+  {
+    "nome_completo": "Diego Martins Costa",
+    "email": "diego.costa@exemplo.com",
+    "telefone": "(24) 99644-5566",
+    "cep": "25625-075",
+    "endereco": "Rua Teresa",
+    "numero": "310",
+    "complemento": "",
+    "bairro": "Alto da Serra",
+    "cidade": "Petrópolis",
+    "estado": "RJ"
+  },
+  {
+    "nome_completo": "Fernanda Ribeiro Lima",
+    "email": "fernanda.lima@exemplo.com",
+    "telefone": "(24) 99555-6677",
+    "cep": "25620-040",
+    "endereco": "Rua 16 de Março",
+    "numero": "95",
+    "complemento": "Loja 3",
+    "bairro": "Centro",
+    "cidade": "Petrópolis",
+    "estado": "RJ"
+  }
+]

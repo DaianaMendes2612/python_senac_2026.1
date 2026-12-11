@@ -1,0 +1,22 @@
+[
+  { "nome": "Literatura Brasileira", "descricao": "Romances, contos e crônicas de autores brasileiros." },
+  { "nome": "Literatura Estrangeira", "descricao": "Obras literárias traduzidas de diversos países." },
+  { "nome": "Ficção Científica", "descricao": "Futuros alternativos, espaço, tecnologia e especulação." },
+  { "nome": "Fantasia", "descricao": "Mundos mágicos, criaturas míticas e épicos." },
+  { "nome": "Mistério e Suspense", "descricao": "Investigações, enigmas e tramas de tensão." },
+  { "nome": "Terror e Horror", "descricao": "Narrativas sombrias, sobrenaturais e psicológicas." },
+  { "nome": "Romance", "descricao": "Histórias centradas em relações afetivas e dramas pessoais." },
+  { "nome": "Poesia", "descricao": "Coletâneas poéticas, versos e lírica." },
+  { "nome": "Biografia e Memórias", "descricao": "Relatos de vida, autobiografias e perfis históricos." },
+  { "nome": "História", "descricao": "Estudos e narrativas sobre períodos e eventos históricos." },
+  { "nome": "Filosofia", "descricao": "Ética, lógica, metafísica e pensamento filosófico." },
+  { "nome": "Psicologia", "descricao": "Comportamento humano, cognição e saúde mental." },
+  { "nome": "Administração e Gestão", "descricao": "Organização, liderança, processos e estratégia." },
+  { "nome": "Economia e Finanças", "descricao": "Mercados, orçamento, investimentos e análise econômica." },
+  { "nome": "Programação e Tecnologia", "descricao": "Desenvolvimento de software, dados, redes e sistemas." },
+  { "nome": "Ciência e Matemática", "descricao": "Física, biologia, estatística e divulgação científica." },
+  { "nome": "Educação e Pedagogia", "descricao": "Didática, aprendizagem, ensino e formação docente." },
+  { "nome": "Direito e Cidadania", "descricao": "Legislação, instituições, normas e direitos." },
+  { "nome": "Saúde e Bem-Estar", "descricao": "Hábitos saudáveis, prevenção e qualidade de vida." },
+  { "nome": "Infantojuvenil", "descricao": "Livros voltados para crianças e jovens leitores." }
+]
